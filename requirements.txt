@@ -1,0 +1,13 @@
+streamlit
+requests
+groq
+moviepy==1.0.3
+elevenlabs
+gtts
+Pillow
+python-dotenv
+imageio-ffmpeg
+imageio[ffmpeg]
+huggingface_hub
+gradio_client
+google-genai
